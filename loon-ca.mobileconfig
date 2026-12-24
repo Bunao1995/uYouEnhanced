@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>PayloadContent</key>
+<array>
+<dict>
+<key>PayloadCertificateFileName</key>
+<string>loon-ca.cer</string>
+<key>PayloadContent</key>
+<data>
+MIIDPzCCAiegAwIBAgIUcBIa5DbJTPJyrm+aHYiirPxtvEswDQYJKoZIhvcNAQELBQAwJzElMCMGA1UEAwwcTG9vbiBDdXN0b20gUm9vdCBDZXJ0aWZpY2F0ZTAeFw0yNjEyMjQxOTAyMjdaFw0zNjEyMjExOTAyMjdaMCcxJTAjBgNVBAMMHExvb24gQ3VzdG9tIFJvb3QgQ2VydGlmaWNhdGUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC4wJtiGmfCQnBy+yvgzYH+Didw6mKW0x8vlQUyp+gyI/KIZAD7/jPXDlhHOqoh89C7nolfKtSu7l6TzpWjANdIQdySgdVzmFF/VVB0f5YfBhLLS+kBxULpQ0f02Yu1kuJvSbBTlcNF66bnC3+1F1JFvYLx7hsSBfuSpwl6TCGhrJdIi4UY6W5XdqH/LQLO1u+qnpK2xgWpOvU91+CBi0r4CiqgskNklTFgloSpQqwGjk/qyKZ2l7mSP4RFk+gZRNtOZIFm9QK1H2GjejBllh0H+Voop6WNzWFvKRFgqeEKe1lP7C60que2IugQ2k9FNioADRsX1RvfLKiT7V62CvwPAgMBAAGjYzBhMB0GA1UdDgQWBBQiDFtB53LAxdKrrCIeyhOs0/RPiDAfBgNVHSMEGDAWgBQiDFtB53LAxdKrrCIeyhOs0/RPiDAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjANBgkqhkiG9w0BAQsFAAOCAQEAYSS1p+ELaAzepU9hm0uYSLpSZpwMlfSiwZfPVZtjyPt0g1jngSwUx1psirzt70kYuZ8oj8ar5mBGzUp0jRhpaMucVpDLGEFfbQuC6zDLkIpHUJ96PXF/FrJtwenqdkhcX/+Rlrjka0Iwj2cQeUzddWkDv2eshfxyrlirGL0haSI2W2WNrbWFGv5xSSWitPXp401NX6wk7KqsHMCax8oKFPhrpUnJW1+UwvqPOH5rSbe616GBL7lTebaWijmY5wWBd6FQDMJrKQh0TY3Q4DJbvbuAaQQ9p94Hf93hNRKCSUaytR90RB60VY3ML/mesSrG1opOHQibusW+hD0WDy/myQ==
+</data>
+<key>PayloadDescription</key>
+<string>Loon MitM CA</string>
+<key>PayloadDisplayName</key>
+<string>Loon Custom Root Certificate</string>
+<key>PayloadIdentifier</key>
+<string>com.reve.loonca.cert.66ecee7f-7877-47fd-ab3e-ea76488da3e7</string>
+<key>PayloadType</key>
+<string>com.apple.security.root</string>
+<key>PayloadUUID</key>
+<string>02EAA502-A1D6-4BD3-B99A-8DAB2A927237</string>
+<key>PayloadVersion</key>
+<integer>1</integer>
+</dict>
+</array>
+<key>PayloadDisplayName</key>
+<string>Loon CA</string>
+<key>PayloadIdentifier</key>
+<string>com.reve.loonca.d0498df6-29ed-480f-a70a-3c2bc9a86cc0</string>
+<key>PayloadType</key>
+<string>Configuration</string>
+<key>PayloadUUID</key>
+<string>DFCBBF3B-3908-40CD-862F-D52C8AE22ECB</string>
+<key>PayloadVersion</key>
+<integer>1</integer>
+</dict>
+</plist>
