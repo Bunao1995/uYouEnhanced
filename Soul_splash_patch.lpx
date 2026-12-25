@@ -1,14 +1,18 @@
 #!name=Soul开屏补丁
-#!desc=补齐 Loon 版 Soul 去广告漏掉的开屏口子：ssp 广告配置接口、素材 CDN 整段、奖励广告域名、聊天入口广告接口。规则照搬本人 Surge 已验版 soul-adsblock。
+#!desc=v2：补齐 Loon 版 Soul 去广告漏掉的开屏口子。ssp 广告主域名整段拒绝 + 广告配置接口 + 素材 CDN 整段 + 第三方聚合广告域名（1rtb/美团/maplehaze）+ 奖励广告域名。规则来源：本人 Surge 已验版 soul-adsblock + 7452323 Soul 插件的域名清单（仅取域名级规则，不含其解锁脚本）。
 #!author=Muse
 #!tag=去广告
 
 [Rule]
+DOMAIN, ssp.soulapp.cn, REJECT
 DOMAIN, ad-reward.soulapp.cn, REJECT
 DOMAIN-SUFFIX, cdn.soulapp.cn, REJECT
+DOMAIN, ssp.1rtb.com, REJECT
+DOMAIN, impdsp.meituan.com, REJECT
+DOMAIN, s3plus.meituan.net, REJECT
+DOMAIN, ssp.maplehaze.cn, REJECT
 
 [Rewrite]
-request if ${url} ~= /^https:\/\/ssp\.soulapp\.cn\/api\/ad\/config/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/api-chat\.soulapp\.cn\/chat\/entrance\/first/i then reject_dict(200)
 
 [MitM]
